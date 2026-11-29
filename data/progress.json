@@ -1,5 +1,5 @@
 {
-  "current_day": 29,
+  "current_day": 30,
   "history": [
     {
       "day": 1,
@@ -658,6 +658,18 @@
         "success": true,
         "media_id": "18033318527691315",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 29,
+      "title": "Day 29: High-Converting Copywriting: Writing Headlines That Grab Attention",
+      "timestamp": "2026-11-29T18:28:28.453797+05:30",
+      "ig_publish": {
+        "success": false,
+        "error": "{\"error\":{\"message\":\"Only photo or video can be accepted as media type.\",\"code\":9004,\"type\":\"OAuthException\",\"error_subcode\":2207052,\"is_transient\":false,\"error_user_msg\":\"The media could not be fetched from this URI: https://raw.githubusercontent.com/hamravichauhan/promo/main/output/day_029_playbook_dark.jpg.Please check the limitations section in our development document for more information: https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media#creating\",\"error_user_title\":\"Media download has failed. The media URI doesn't meet our requirements.\",\"fbtrace_id\":\"A_-lxgW2-MU33-QEb05Kl3R\"}}"
       }
     }
   ],
