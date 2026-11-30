@@ -684,7 +684,20 @@
         "media_id": "18131932564890354",
         "username": "extrovertnerd"
       }
+    },
+    {
+      "session": "night",
+      "target": "extrovertnerd",
+      "type": "client_offer",
+      "offer_id": 3,
+      "title": "Why High-Ticket Businesses Are Leaving WordPress & Shopify Templates",
+      "timestamp": "2026-11-30T20:26:53.906734+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "17932160559426773",
+        "username": "extrovertnerd"
+      }
     }
   ],
-  "current_offer": 3
+  "current_offer": 4
 }
