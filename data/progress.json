@@ -1,5 +1,5 @@
 {
-  "current_day": 1,
+  "current_day": 2,
   "history": [
     {
       "day": 1,
@@ -760,6 +760,19 @@
         "success": true,
         "media_id": "18138009841668743",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 1,
+      "title": "The 3-Second Rule That Kills 53% of Your Sales",
+      "timestamp": "2026-12-05T18:28:57.509335+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18105781709055214",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
