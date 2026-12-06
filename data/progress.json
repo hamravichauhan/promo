@@ -800,7 +800,20 @@
         "media_id": "18141213211652445",
         "username": "extrovertnerd.dev"
       }
+    },
+    {
+      "session": "night",
+      "target": "extrovertnerd",
+      "type": "client_offer",
+      "offer_id": 1,
+      "title": "Why 85% of Business Websites Leak 70% of Qualified Leads",
+      "timestamp": "2026-12-07T04:09:26.789435+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18171260503470253",
+        "username": "extrovertnerd"
+      }
     }
   ],
-  "current_offer": 1
+  "current_offer": 2
 }
