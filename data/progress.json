@@ -1,5 +1,5 @@
 {
-  "current_day": 2,
+  "current_day": 3,
   "history": [
     {
       "day": 1,
@@ -786,6 +786,19 @@
         "success": true,
         "media_id": "18657304201057209",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 2,
+      "title": "Why You Must Stop Uploading 5MB PNGs Today",
+      "timestamp": "2026-12-06T18:25:29.465941+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18141213211652445",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
