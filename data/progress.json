@@ -1,5 +1,5 @@
 {
-  "current_day": 3,
+  "current_day": 4,
   "history": [
     {
       "day": 1,
@@ -825,6 +825,19 @@
         "success": true,
         "media_id": "17941958259123737",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "morning",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 3,
+      "title": "TTFB Explained: How to Serve Pages in 50 Milliseconds",
+      "timestamp": "2026-12-08T10:20:35.246099+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18061733318565369",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
