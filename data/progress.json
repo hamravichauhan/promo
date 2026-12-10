@@ -865,7 +865,20 @@
         "media_id": "18101621189445311",
         "username": "extrovertnerd"
       }
+    },
+    {
+      "session": "night",
+      "target": "extrovertnerd",
+      "type": "client_offer",
+      "offer_id": 5,
+      "title": "Upgrade From Clunky Google Drive & Email to a Branded Client Portal",
+      "timestamp": "2026-12-11T00:47:51.010486+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18134446244308595",
+        "username": "extrovertnerd"
+      }
     }
   ],
-  "current_offer": 5
+  "current_offer": 6
 }
