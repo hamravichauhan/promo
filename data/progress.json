@@ -904,7 +904,20 @@
         "media_id": "18116346224239930",
         "username": "extrovertnerd"
       }
+    },
+    {
+      "session": "night",
+      "target": "extrovertnerd",
+      "type": "client_offer",
+      "offer_id": 8,
+      "title": "Turn Disconnected Business Data Into A Real-Time Executive Dashboard",
+      "timestamp": "2026-12-14T00:22:35.757259+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18022795064979594",
+        "username": "extrovertnerd"
+      }
     }
   ],
-  "current_offer": 8
+  "current_offer": 1
 }
