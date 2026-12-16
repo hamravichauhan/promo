@@ -956,7 +956,20 @@
         "media_id": "18123762040969623",
         "username": "extrovertnerd"
       }
+    },
+    {
+      "session": "night",
+      "target": "extrovertnerd",
+      "type": "client_offer",
+      "offer_id": 4,
+      "title": "Launch Your Custom Web App MVP in 14 Days Instead of 6 Months",
+      "timestamp": "2026-12-17T04:25:25.608193+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18224218207347372",
+        "username": "extrovertnerd"
+      }
     }
   ],
-  "current_offer": 4
+  "current_offer": 5
 }
