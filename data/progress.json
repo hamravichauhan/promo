@@ -1,5 +1,5 @@
 {
-  "current_day": 4,
+  "current_day": 5,
   "history": [
     {
       "day": 1,
@@ -968,6 +968,19 @@
         "success": true,
         "media_id": "18224218207347372",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 4,
+      "title": "The Plugin Trap: Why 25 Plugins Choke Your Website",
+      "timestamp": "2026-12-17T16:18:44.014719+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18172845202468752",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
