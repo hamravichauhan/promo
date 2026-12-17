@@ -27,8 +27,16 @@ except ImportError:
                     k, v = line.split("=", 1)
                     os.environ[k.strip()] = v.strip().strip('"').strip("'")
 
+import re
+
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+
+
+def _redact_secrets(msg: object) -> str:
+    s = str(msg)
+    s = re.sub(r"bot\d{8,12}:[A-Za-z0-9_-]{20,}", "bot[REDACTED]", s)
+    return s
 
 
 def send_telegram_text(message: str) -> bool:
@@ -55,7 +63,7 @@ def send_telegram_text(message: str) -> bool:
                 data = json.loads(res.read().decode("utf-8"))
                 return data.get("ok", False)
         except Exception as e:
-            print(f"[-] Telegram attempt {attempt} failed: {e}")
+            print(f"[-] Telegram attempt {attempt} failed: {_redact_secrets(e)}")
             if attempt < 3:
                 time.sleep(2)
     return False
@@ -84,7 +92,7 @@ def send_to_telegram(photo_path_or_url: str, caption_text: str = "") -> bool:
                     print("✅ Successfully delivered poster to Telegram via URL!")
                     return True
         except Exception as e:
-            print(f"[-] Telegram URL send exception: {e}")
+            print(f"[-] Telegram URL send exception: {_redact_secrets(e)}")
 
     # If it's a local file path, use multipart form data
     if os.path.exists(photo_path_or_url):
