@@ -1047,7 +1047,20 @@
         "media_id": "18044113682853188",
         "username": "extrovertnerd"
       }
+    },
+    {
+      "session": "midday",
+      "target": "extrovertnerd",
+      "type": "client_offer",
+      "offer_id": 2,
+      "title": "Stop Paying $500/Month for 6 SaaS Apps That Don't Talk to Each Other",
+      "timestamp": "2026-12-20T15:26:55.071457+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18021590684993620",
+        "username": "extrovertnerd"
+      }
     }
   ],
-  "current_offer": 2
+  "current_offer": 3
 }
