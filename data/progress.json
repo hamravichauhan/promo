@@ -1,5 +1,5 @@
 {
-  "current_day": 5,
+  "current_day": 6,
   "history": [
     {
       "day": 1,
@@ -1072,6 +1072,19 @@
         "success": true,
         "media_id": "18347913889277353",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 5,
+      "title": "Eliminate Layout Shift (CLS): Stop Elements Jumping Around",
+      "timestamp": "2026-12-21T17:03:34.221009+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18465900145124211",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
