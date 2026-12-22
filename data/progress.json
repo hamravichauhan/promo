@@ -1,5 +1,5 @@
 {
-  "current_day": 6,
+  "current_day": 7,
   "history": [
     {
       "day": 1,
@@ -1098,6 +1098,19 @@
         "success": true,
         "media_id": "17936203203163252",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 6,
+      "title": "JavaScript Defer vs Async: Unblock the Browser Main-Thread",
+      "timestamp": "2026-12-22T16:32:20.580216+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18100942325130607",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
