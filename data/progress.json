@@ -1,5 +1,5 @@
 {
-  "current_day": 7,
+  "current_day": 8,
   "history": [
     {
       "day": 1,
@@ -1124,6 +1124,19 @@
         "success": true,
         "media_id": "18122524589029217",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 7,
+      "title": "Brotli vs Gzip: The Free 20% Bandwidth Compression Win",
+      "timestamp": "2026-12-23T16:43:22.274806+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18152106667595980",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
