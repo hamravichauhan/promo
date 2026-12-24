@@ -1,5 +1,5 @@
 {
-  "current_day": 8,
+  "current_day": 9,
   "history": [
     {
       "day": 1,
@@ -1150,6 +1150,19 @@
         "success": true,
         "media_id": "18140245645656997",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 8,
+      "title": "Why Multi-Region Edge Hosting Beats a Single Central Server",
+      "timestamp": "2026-12-24T16:42:21.289264+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18102741941661990",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
