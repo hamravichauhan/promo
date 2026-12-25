@@ -1,5 +1,5 @@
 {
-  "current_day": 9,
+  "current_day": 10,
   "history": [
     {
       "day": 1,
@@ -1176,6 +1176,19 @@
         "success": true,
         "media_id": "17955643020056360",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 9,
+      "title": "Native Lazy Loading: Saving Megabytes of Data on Mobile",
+      "timestamp": "2026-12-25T16:51:56.446175+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18393679501239974",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
