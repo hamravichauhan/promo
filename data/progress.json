@@ -1,5 +1,5 @@
 {
-  "current_day": 12,
+  "current_day": 13,
   "history": [
     {
       "day": 1,
@@ -1254,6 +1254,19 @@
         "success": true,
         "media_id": "18392059219234158",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 12,
+      "title": "Database Query Optimization: The Hidden Server Killer",
+      "timestamp": "2026-12-28T18:20:31.802292+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18135690319878537",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
