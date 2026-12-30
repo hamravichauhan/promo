@@ -1,5 +1,5 @@
 {
-  "current_day": 14,
+  "current_day": 15,
   "history": [
     {
       "day": 1,
@@ -1306,6 +1306,19 @@
         "success": true,
         "media_id": "17976386334200442",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 14,
+      "title": "The Mobile CPU Bottleneck: Why Low-End Phones Crash",
+      "timestamp": "2026-12-30T17:06:16.700738+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18129999491057244",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
