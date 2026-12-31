@@ -1,5 +1,5 @@
 {
-  "current_day": 15,
+  "current_day": 16,
   "history": [
     {
       "day": 1,
@@ -1332,6 +1332,19 @@
         "success": true,
         "media_id": "18144627802722906",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 15,
+      "title": "The Google Lighthouse 100/100 Checklist: What Actually Counts",
+      "timestamp": "2026-12-31T17:28:03.985672+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "17985064334964239",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
