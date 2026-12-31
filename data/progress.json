@@ -1346,7 +1346,20 @@
         "media_id": "17985064334964239",
         "username": "extrovertnerd.dev"
       }
+    },
+    {
+      "session": "night",
+      "target": "extrovertnerd",
+      "type": "client_offer",
+      "offer_id": 6,
+      "title": "Save 20+ Hours Every Week by Automating Repetitive Business Tasks",
+      "timestamp": "2027-01-01T01:12:48.691624+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18465400867193880",
+        "username": "extrovertnerd"
+      }
     }
   ],
-  "current_offer": 6
+  "current_offer": 7
 }
