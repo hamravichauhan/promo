@@ -1,5 +1,5 @@
 {
-  "current_day": 16,
+  "current_day": 17,
   "history": [
     {
       "day": 1,
@@ -1358,6 +1358,19 @@
         "success": true,
         "media_id": "18465400867193880",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 16,
+      "title": "The 5-Second Rule: Can Visitors Tell What You Sell Instantly?",
+      "timestamp": "2027-01-01T17:43:43.712407+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "17936748363429004",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
