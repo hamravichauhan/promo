@@ -1372,7 +1372,20 @@
         "media_id": "17936748363429004",
         "username": "extrovertnerd.dev"
       }
+    },
+    {
+      "session": "night",
+      "target": "extrovertnerd",
+      "type": "client_offer",
+      "offer_id": 7,
+      "title": "Why A $3,000 Landing Page Pays For Itself In 30 Days",
+      "timestamp": "2027-01-02T03:29:16.220176+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "18016389581771861",
+        "username": "extrovertnerd"
+      }
     }
   ],
-  "current_offer": 7
+  "current_offer": 8
 }
