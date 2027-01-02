@@ -1,5 +1,5 @@
 {
-  "current_day": 17,
+  "current_day": 18,
   "history": [
     {
       "day": 1,
@@ -1384,6 +1384,19 @@
         "success": true,
         "media_id": "18016389581771861",
         "username": "extrovertnerd"
+      }
+    },
+    {
+      "session": "evening",
+      "target": "extrovertnerd.dev",
+      "type": "playbook",
+      "day": 17,
+      "title": "Above-the-Fold Blueprint: The 4 Must-Have Hero Elements",
+      "timestamp": "2027-01-02T16:37:29.326020+05:30",
+      "ig_publish": {
+        "success": true,
+        "media_id": "17971745234980769",
+        "username": "extrovertnerd.dev"
       }
     }
   ],
